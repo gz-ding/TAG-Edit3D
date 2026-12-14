@@ -6,5 +6,4 @@
 
 ## NEWS:
 
-- **2026-12-14**　TAG-Edit3D 代码尚未开源，后续将在本仓库发布。
-- **2026-12-08**　[论文](https://arxiv.org/abs/2612.13320)已提交至 arXiv。[项目主页](https://gz-ding.github.io/TAG-Edit3D-page/)已上线，可查看多视角编辑结果和 3DGS 编辑前后对比视频。
+- **2026-12-08**　We submitted our [paper](https://arxiv.org/abs/2612.13320) to arXiv and published the [project page](https://gz-ding.github.io/TAG-Edit3D-page/).
